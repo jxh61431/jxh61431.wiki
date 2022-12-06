@@ -1,3 +1,3 @@
 
 
-<a href="github.com/2022-oss">OSS QB 4조</a>
+[github.com/2022-oss](https://github.com/2022-oss)
